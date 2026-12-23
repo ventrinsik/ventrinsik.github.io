@@ -1,8 +1,19 @@
+* {
+    box-sizing: border-box;
+}
+
+
 nav {
-    background-color: #f49bde;
-    padding: 10px;
-    width: 100%;
-    height: 50px;
+    background-color: #49304f;
+    min-height: 20px;
+    container-type: normal;
+    text-align: center;
+}
+
+
+body header nav a {
+    color: #f2f2f2;
+    text-decoration: none;
 }
 
 
@@ -12,8 +23,9 @@ nav ul {
     margin: 0px;
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 0px;
     justify-content: center;
+
 }
 
 
@@ -21,11 +33,19 @@ nav ul li {
     flex: 1;
     display: flex;
     justify-content: center;
-    font-size: clamp(16px, 1.5vw, 24px);
+    font-size: clamp(15px, 3.5cqw, 30px);
+}
+
+
+body a {
+    color: #189d2c;
+    text-decoration: none;
 }
 
 
 body {
+    background-color: #252525;
     font-family: 'Nunito', sans-serif;
-    
+    color: #d6d6d6;
+    text-align: left;
 }
