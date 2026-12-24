@@ -6,7 +6,7 @@
 nav {
     background-color: #49304f;
     min-height: 20px;
-    container-type: normal;
+    container-type: inline-size;
     text-align: center;
 }
 
@@ -21,21 +21,19 @@ nav ul li {
     flex: 1;
     display: flex;
     justify-content: center;
+    align-items: center;
     font-size: clamp(15px, 3.5cqw, 30px);
 }
 
 
 nav img {
     border-radius: 50%;
-    aspect-ratio: 1/1;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
-    object-position: middle;
-    min-height: 15px;
+    object-position: center;
     height: 1.5em;
-    max-height: 1.5em;
-    min-width: 15px;
     width: 1.5em;
-    max-width: 1.5em;
+    display: block;
 }
 
 
