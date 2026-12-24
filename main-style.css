@@ -29,8 +29,9 @@ nav img {
     border-radius: 50%;
     aspect-ratio: 1/1;
     object-fit: cover;
-    height: 1.5em;
+    min-height: 20px;
     max-height: 1.5em;
+    height: 1.5em;
 }
 
 
