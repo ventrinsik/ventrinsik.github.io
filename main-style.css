@@ -31,7 +31,11 @@ nav img {
     object-fit: cover;
     object-position: middle;
     min-height: 15px;
+    height: 1.5em;
     max-height: 1.5em;
+    min-width: 15px;
+    width: 1.5em;
+    max-width: 1.5em;
 }
 
 
